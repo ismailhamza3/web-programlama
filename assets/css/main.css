@@ -1,0 +1,57 @@
+    [v-cloak] { display: none !important; }
+    html, body {
+      font-family: 'Inter', 'Roboto', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      background-color: #ffffff;
+      color: #181818;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .fade-enter-active, .fade-leave-active { transition: opacity 0.2s ease; }
+    .fade-enter-from, .fade-leave-to { opacity: 0; }
+    .asus-link-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: #006ce1;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+    .asus-link-arrow:hover { color: #004b9f; text-decoration: underline; }
+    .asus-link-arrow-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: #4aa3ff;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+    .asus-link-arrow-light:hover { color: #82c2ff; text-decoration: underline; }
+    .hero-ai-bg {
+      background: radial-gradient(circle at 72% 48%, rgba(0, 108, 225, 0.36) 0%, rgba(18, 28, 60, 0.9) 42%, #05070d 82%);
+    }
+    .hero-rog-bg {
+      background: radial-gradient(circle at 68% 50%, rgba(220, 38, 38, 0.26) 0%, rgba(28, 12, 18, 0.92) 45%, #070709 85%);
+    }
+    .hero-dark-bg {
+      background: radial-gradient(circle at 50% 62%, rgba(56, 86, 130, 0.32) 0%, #101319 52%, #050608 100%);
+    }
+    .hero-oled-bg {
+      background: radial-gradient(circle at 55% 58%, rgba(124, 58, 237, 0.24) 0%, rgba(14, 18, 30, 0.95) 55%, #06070a 100%);
+    }
+    .hero-duo-bg {
+      background: linear-gradient(180deg, #f3f5f8 0%, #e4e9f0 55%, #d6dee8 100%);
+    }
+    .promo-rose-bg {
+      background: linear-gradient(180deg, #f9f3f2 0%, #f1e4e3 60%, #e8d6d4 100%);
+    }
+    .promo-win-bg {
+      background: linear-gradient(180deg, #eef6ff 0%, #dcebff 60%, #cce0fa 100%);
+    }
+    .banner-blue-bg {
+      background: linear-gradient(110deg, #003e8a 0%, #006ce1 55%, #0090ff 100%);
+    }
+    .asus-mega-shadow {
+      box-shadow: 0 18px 38px -8px rgba(0, 0, 0, 0.14);
+    }

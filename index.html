@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASUS Türkiye | Dizüstü Bilgisayar, Oyun, Monitör, Anakart ve E-Store</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23006ce1'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23ffffff' font-family='Arial, sans-serif' font-weight='800' font-size='20'%3EASUS%3C/text%3E%3C/svg%3E" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind.config.js"></script>
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <!-- Vue 3 Composition API (Production Global Build) -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+</head>
+<body class="bg-white text-[#181818] selection:bg-[#006ce1] selection:text-white">
+  <div id="app" v-cloak>
+    <!-- Active Layout Template wrapping the Active Route Page -->
+    <component :is="activeLayoutComponent">
+      <component :is="activePageComponent" :key="routerKey"></component>
+    </component>
+
+    <!-- Global Modals, Drawers, Help Chip & Toast Notifications -->
+    <mini-cart-drawer></mini-cart-drawer>
+    <mobile-menu-drawer></mobile-menu-drawer>
+    <quick-view-modal></quick-view-modal>
+    <auth-modal></auth-modal>
+    <address-modal></address-modal>
+    <cookie-modal></cookie-modal>
+    <architecture-modal></architecture-modal>
+    <help-widget></help-widget>
+    <toast-container></toast-container>
+  </div>
+
+  <!-- Fallback if Vue CDN fails to load -->
+  <script src="utils/cdn-fallback.js"></script>
+
+  <script src="utils/vue.js"></script>
+  <script src="data/images.js"></script>
+  <script src="utils/storage.js"></script>
+  <script src="utils/format.js"></script>
+  <script src="data/categories.js"></script>
+  <script src="data/brands.js"></script>
+  <script src="data/announcements.js"></script>
+  <script src="data/campaigns.js"></script>
+  <script src="data/hero-slides.js"></script>
+  <script src="data/products.js"></script>
+  <script src="stores/ui.js"></script>
+  <script src="stores/auth.js"></script>
+  <script src="stores/favorites.js"></script>
+  <script src="stores/cart.js"></script>
+  <script src="stores/catalog.js"></script>
+  <script src="composables/useAuth.js"></script>
+  <script src="composables/useCart.js"></script>
+  <script src="composables/useProducts.js"></script>
+  <script src="composables/useToast.js"></script>
+  <script src="composables/useDebounce.js"></script>
+  <script src="composables/useFormValidation.js"></script>
+  <script src="router/index.js"></script>
+  <script src="app.js"></script>
+  <script src="components/atoms/AsusLogo.js"></script>
+  <script src="components/atoms/RogWordmark.js"></script>
+  <script src="components/atoms/MegaIcon.js"></script>
+  <script src="components/atoms/ProductImage.js"></script>
+  <script src="components/atoms/AppButton.js"></script>
+  <script src="components/atoms/AppBadge.js"></script>
+  <script src="components/atoms/AppTag.js"></script>
+  <script src="components/atoms/RatingStars.js"></script>
+  <script src="components/atoms/PriceText.js"></script>
+  <script src="components/atoms/StockPill.js"></script>
+  <script src="components/atoms/AppSpinner.js"></script>
+  <script src="components/atoms/AppInput.js"></script>
+  <script src="components/atoms/AppSelect.js"></script>
+  <script src="components/atoms/AppCheckbox.js"></script>
+  <script src="components/atoms/AppDivider.js"></script>
+  <script src="components/atoms/SkeletonCard.js"></script>
+  <script src="components/atoms/IconSvg.js"></script>
+  <script src="components/molecules/FormField.js"></script>
+  <script src="components/molecules/QuantitySelector.js"></script>
+  <script src="components/molecules/BreadcrumbBar.js"></script>
+  <script src="components/molecules/ProductPriceBlock.js"></script>
+  <script src="components/molecules/CartLineItem.js"></script>
+  <script src="components/molecules/PaginationBar.js"></script>
+  <script src="components/molecules/AccordionItem.js"></script>
+  <script src="components/molecules/EmptyState.js"></script>
+  <script src="components/molecules/SearchBar.js"></script>
+  <script src="components/molecules/ToastBanner.js"></script>
+  <script src="components/organisms/HeaderBar.js"></script>
+  <script src="components/organisms/HeroCarousel.js"></script>
+  <script src="components/organisms/EstoreDealCard.js"></script>
+  <script src="components/organisms/ProductCard.js"></script>
+  <script src="components/organisms/FilterSidebar.js"></script>
+  <script src="components/organisms/CheckoutSummary.js"></script>
+  <script src="components/organisms/MiniCartDrawer.js"></script>
+  <script src="components/organisms/MobileMenuDrawer.js"></script>
+  <script src="components/organisms/QuickViewModal.js"></script>
+  <script src="components/organisms/AuthModal.js"></script>
+  <script src="components/organisms/AddressModal.js"></script>
+  <script src="components/organisms/CookieModal.js"></script>
+  <script src="components/organisms/ArchitectureModal.js"></script>
+  <script src="components/organisms/HelpWidget.js"></script>
+  <script src="components/organisms/ToastContainer.js"></script>
+  <script src="components/organisms/FooterBar.js"></script>
+  <script src="layouts/default.js"></script>
+  <script src="layouts/auth.js"></script>
+  <script src="layouts/checkout.js"></script>
+  <script src="layouts/account.js"></script>
+  <script src="pages/home.js"></script>
+  <script src="pages/category.js"></script>
+  <script src="pages/brand.js"></script>
+  <script src="pages/search.js"></script>
+  <script src="pages/product.js"></script>
+  <script src="pages/campaigns.js"></script>
+  <script src="pages/cart.js"></script>
+  <script src="pages/checkout.js"></script>
+  <script src="pages/order-confirmation.js"></script>
+  <script src="pages/login.js"></script>
+  <script src="pages/register.js"></script>
+  <script src="pages/forgot.js"></script>
+  <script src="pages/account-profile.js"></script>
+  <script src="pages/account-orders.js"></script>
+  <script src="pages/account-addresses.js"></script>
+  <script src="pages/account-favorites.js"></script>
+  <script src="pages/account-reviews.js"></script>
+  <script src="pages/static.js"></script>
+  <script src="pages/not-found.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
